@@ -1,0 +1,8 @@
+venv/
+raw_videos/
+features/
+models/
+__pycache__/
+*.mp4
+*.npy
+reports/contact_sheets/

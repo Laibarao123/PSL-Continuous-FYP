@@ -1,0 +1,641 @@
+﻿video_id,signer,domain,sentence_id,take,urdu_text,gloss_roman,gloss_urdu,include
+S03_BANK01_T1,S03,BANK,BANK-01,T1,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA NAYA BANK ACCOUNT KHULWANA,میں چاہتا نیا بینک اکاؤنٹ کھلوانا,True
+S03_BANK01_T2,S03,BANK,BANK-01,T2,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA NAYA BANK ACCOUNT KHULWANA,میں چاہتا نیا بینک اکاؤنٹ کھلوانا,True
+S03_BANK01_T3,S03,BANK,BANK-01,T3,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA NAYA BANK ACCOUNT KHULWANA,میں چاہتا نیا بینک اکاؤنٹ کھلوانا,True
+S03_BANK01_T4,S03,BANK,BANK-01,T4,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA NAYA BANK ACCOUNT KHULWANA,میں چاہتا نیا بینک اکاؤنٹ کھلوانا,True
+S03_BANK02_T1,S03,BANK,BANK-02,T1,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ME CHAHTA BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,میں چاہتا بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S03_BANK02_T2,S03,BANK,BANK-02,T2,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ME CHAHTA BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,میں چاہتا بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S03_BANK02_T3,S03,BANK,BANK-02,T3,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ME CHAHTA BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,میں چاہتا بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S03_BANK02_T4,S03,BANK,BANK-02,T4,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ME CHAHTA BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,میں چاہتا بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S03_BANK03_T1,S03,BANK,BANK-03,T1,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM ANDAR MADAD,میں فارم اندر مدد,True
+S03_BANK03_T2,S03,BANK,BANK-03,T2,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM ANDAR MADAD,میں فارم اندر مدد,True
+S03_BANK03_T3,S03,BANK,BANK-03,T3,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM ANDAR MADAD,میں فارم اندر مدد,True
+S03_BANK03_T4,S03,BANK,BANK-03,T4,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM ANDAR MADAD,میں فارم اندر مدد,True
+S03_BANK04_T1,S03,BANK,BANK-04,T1,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S03_BANK04_T2,S03,BANK,BANK-04,T2,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S03_BANK04_T3,S03,BANK,BANK-04,T3,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S03_BANK04_T4,S03,BANK,BANK-04,T4,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S03_BANK05_T1,S03,BANK,BANK-05,T1,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S03_BANK05_T2,S03,BANK,BANK-05,T2,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S03_BANK05_T3,S03,BANK,BANK-05,T3,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S03_BANK05_T4,S03,BANK,BANK-05,T4,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S03_BANK06_T1,S03,BANK,BANK-06,T1,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME CHAHTA DEKHNA PAISE ANDAR KITNA,میں چاہتا دیکھنا پیسے اندر کتنا,True
+S03_BANK06_T2,S03,BANK,BANK-06,T2,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME CHAHTA DEKHNA PAISE ANDAR KITNA,میں چاہتا دیکھنا پیسے اندر کتنا,True
+S03_BANK06_T3,S03,BANK,BANK-06,T3,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME CHAHTA DEKHNA PAISE ANDAR KITNA,میں چاہتا دیکھنا پیسے اندر کتنا,True
+S03_BANK06_T4,S03,BANK,BANK-06,T4,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME CHAHTA DEKHNA PAISE ANDAR KITNA,میں چاہتا دیکھنا پیسے اندر کتنا,True
+S03_BANK07_T1,S03,BANK,BANK-07,T1,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S03_BANK07_T2,S03,BANK,BANK-07,T2,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S03_BANK07_T3,S03,BANK,BANK-07,T3,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S03_BANK07_T4,S03,BANK,BANK-07,T4,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S03_BANK08_T1,S03,BANK,BANK-08,T1,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S03_BANK08_T2,S03,BANK,BANK-08,T2,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S03_BANK08_T3,S03,BANK,BANK-08,T3,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S03_BANK08_T4,S03,BANK,BANK-08,T4,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S03_BANK09_T1,S03,BANK,BANK-09,T1,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S03_BANK09_T2,S03,BANK,BANK-09,T2,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S03_BANK09_T3,S03,BANK,BANK-09,T3,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S03_BANK09_T4,S03,BANK,BANK-09,T4,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S03_BANK10_T1,S03,BANK,BANK-10,T1,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S03_BANK10_T2,S03,BANK,BANK-10,T2,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S03_BANK10_T3,S03,BANK,BANK-10,T3,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S03_BANK10_T4,S03,BANK,BANK-10,T4,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S03_HOSP01_T1,S03,HOSP,HOSP-01,T1,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA ZAROORAT,میں فوراً ڈاکٹر جانا ضرورت,True
+S03_HOSP01_T2,S03,HOSP,HOSP-01,T2,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA ZAROORAT,میں فوراً ڈاکٹر جانا ضرورت,True
+S03_HOSP01_T3,S03,HOSP,HOSP-01,T3,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA ZAROORAT,میں فوراً ڈاکٹر جانا ضرورت,True
+S03_HOSP01_T4,S03,HOSP,HOSP-01,T4,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA ZAROORAT,میں فوراً ڈاکٹر جانا ضرورت,True
+S03_HOSP02_T1,S03,HOSP,HOSP-02,T1,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S03_HOSP02_T2,S03,HOSP,HOSP-02,T2,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S03_HOSP02_T3,S03,HOSP,HOSP-02,T3,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S03_HOSP02_T4,S03,HOSP,HOSP-02,T4,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S03_HOSP03_T1,S03,HOSP,HOSP-03,T1,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S03_HOSP03_T2,S03,HOSP,HOSP-03,T2,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S03_HOSP03_T3,S03,HOSP,HOSP-03,T3,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S03_HOSP03_T4,S03,HOSP,HOSP-03,T4,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S03_HOSP04_T1,S03,HOSP,HOSP-04,T1,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S03_HOSP04_T2,S03,HOSP,HOSP-04,T2,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S03_HOSP04_T3,S03,HOSP,HOSP-04,T3,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S03_HOSP04_T4,S03,HOSP,HOSP-04,T4,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S03_HOSP05_T1,S03,HOSP,HOSP-05,T1,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S03_HOSP05_T2,S03,HOSP,HOSP-05,T2,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S03_HOSP05_T3,S03,HOSP,HOSP-05,T3,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S03_HOSP05_T4,S03,HOSP,HOSP-05,T4,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S03_HOSP06_T1,S03,HOSP,HOSP-06,T1,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR OR JISM KAMZOOR,میں چکر اور جسم کمزور,True
+S03_HOSP06_T2,S03,HOSP,HOSP-06,T2,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR OR JISM KAMZOOR,میں چکر اور جسم کمزور,True
+S03_HOSP06_T3,S03,HOSP,HOSP-06,T3,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR OR JISM KAMZOOR,میں چکر اور جسم کمزور,True
+S03_HOSP06_T4,S03,HOSP,HOSP-06,T4,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR OR JISM KAMZOOR,میں چکر اور جسم کمزور,True
+S03_HOSP07_T1,S03,HOSP,HOSP-07,T1,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S03_HOSP07_T2,S03,HOSP,HOSP-07,T2,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S03_HOSP07_T3,S03,HOSP,HOSP-07,T3,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S03_HOSP07_T4,S03,HOSP,HOSP-07,T4,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S03_HOSP08_T1,S03,HOSP,HOSP-08,T1,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE KHANA,میں یہ دوائی پہلے سے کھانا,True
+S03_HOSP08_T2,S03,HOSP,HOSP-08,T2,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE KHANA,میں یہ دوائی پہلے سے کھانا,True
+S03_HOSP08_T3,S03,HOSP,HOSP-08,T3,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE KHANA,میں یہ دوائی پہلے سے کھانا,True
+S03_HOSP08_T4,S03,HOSP,HOSP-08,T4,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE KHANA,میں یہ دوائی پہلے سے کھانا,True
+S03_HOSP09_T1,S03,HOSP,HOSP-09,T1,میری رپورٹ کب ملے گی؟,ME REPORT CARD DENA GE KAB,میں رپورٹ کارڈ دینا گے کب,True
+S03_HOSP09_T2,S03,HOSP,HOSP-09,T2,میری رپورٹ کب ملے گی؟,ME REPORT CARD DENA GE KAB,میں رپورٹ کارڈ دینا گے کب,True
+S03_HOSP09_T3,S03,HOSP,HOSP-09,T3,میری رپورٹ کب ملے گی؟,ME REPORT CARD DENA GE KAB,میں رپورٹ کارڈ دینا گے کب,True
+S03_HOSP09_T4,S03,HOSP,HOSP-09,T4,میری رپورٹ کب ملے گی؟,ME REPORT CARD DENA GE KAB,میں رپورٹ کارڈ دینا گے کب,True
+S03_HOSP10_T1,S03,HOSP,HOSP-10,T1,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME DAWAI KHANA WAQT KAB OR KITNA,میں دوائی کھانا وقت کب اور کتنا,True
+S03_HOSP10_T2,S03,HOSP,HOSP-10,T2,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME DAWAI KHANA WAQT KAB OR KITNA,میں دوائی کھانا وقت کب اور کتنا,True
+S03_HOSP10_T3,S03,HOSP,HOSP-10,T3,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME DAWAI KHANA WAQT KAB OR KITNA,میں دوائی کھانا وقت کب اور کتنا,True
+S03_HOSP10_T4,S03,HOSP,HOSP-10,T4,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME DAWAI KHANA WAQT KAB OR KITNA,میں دوائی کھانا وقت کب اور کتنا,True
+S03_NADRA01_T1,S03,NADRA,NADRA-01,T1,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME CNIC NAYA BANWANA,میں شناختی_کارڈ نیا بنوانا,True
+S03_NADRA01_T2,S03,NADRA,NADRA-01,T2,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME CNIC NAYA BANWANA,میں شناختی_کارڈ نیا بنوانا,True
+S03_NADRA01_T3,S03,NADRA,NADRA-01,T3,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME CNIC NAYA BANWANA,میں شناختی_کارڈ نیا بنوانا,True
+S03_NADRA01_T4,S03,NADRA,NADRA-01,T4,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME CNIC NAYA BANWANA,میں شناختی_کارڈ نیا بنوانا,True
+S03_NADRA02_T1,S03,NADRA,NADRA-02,T1,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S03_NADRA02_T2,S03,NADRA,NADRA-02,T2,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S03_NADRA02_T3,S03,NADRA,NADRA-02,T3,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S03_NADRA02_T4,S03,NADRA,NADRA-02,T4,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S03_NADRA03_T1,S03,NADRA,NADRA-03,T1,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC BANWANA,میں شناختی_کارڈ بنوانا,True
+S03_NADRA03_T2,S03,NADRA,NADRA-03,T2,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC BANWANA,میں شناختی_کارڈ بنوانا,True
+S03_NADRA03_T3,S03,NADRA,NADRA-03,T3,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC BANWANA,میں شناختی_کارڈ بنوانا,True
+S03_NADRA03_T4,S03,NADRA,NADRA-03,T4,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC BANWANA,میں شناختی_کارڈ بنوانا,True
+S03_NADRA04_T1,S03,NADRA,NADRA-04,T1,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL,میں نام غلط میں چاہتا تبدیل,True
+S03_NADRA04_T2,S03,NADRA,NADRA-04,T2,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL,میں نام غلط میں چاہتا تبدیل,True
+S03_NADRA04_T3,S03,NADRA,NADRA-04,T3,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL,میں نام غلط میں چاہتا تبدیل,True
+S03_NADRA04_T4,S03,NADRA,NADRA-04,T4,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL,میں نام غلط میں چاہتا تبدیل,True
+S03_NADRA05_T1,S03,NADRA,NADRA-05,T1,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S03_NADRA05_T2,S03,NADRA,NADRA-05,T2,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S03_NADRA05_T3,S03,NADRA,NADRA-05,T3,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S03_NADRA05_T4,S03,NADRA,NADRA-05,T4,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S03_NADRA06_T1,S03,NADRA,NADRA-06,T1,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S03_NADRA06_T2,S03,NADRA,NADRA-06,T2,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S03_NADRA06_T3,S03,NADRA,NADRA-06,T3,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S03_NADRA06_T4,S03,NADRA,NADRA-06,T4,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S03_NADRA07_T1,S03,NADRA,NADRA-07,T1,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT BANWANA,میں چاہتا نیا پاسپورٹ بنوانا,True
+S03_NADRA07_T2,S03,NADRA,NADRA-07,T2,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT BANWANA,میں چاہتا نیا پاسپورٹ بنوانا,True
+S03_NADRA07_T3,S03,NADRA,NADRA-07,T3,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT BANWANA,میں چاہتا نیا پاسپورٹ بنوانا,True
+S03_NADRA07_T4,S03,NADRA,NADRA-07,T4,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT BANWANA,میں چاہتا نیا پاسپورٹ بنوانا,True
+S03_NADRA08_T1,S03,NADRA,NADRA-08,T1,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT CHANGE,میں چاہتا پاسپورٹ چینج,True
+S03_NADRA08_T2,S03,NADRA,NADRA-08,T2,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT CHANGE,میں چاہتا پاسپورٹ چینج,True
+S03_NADRA08_T3,S03,NADRA,NADRA-08,T3,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT CHANGE,میں چاہتا پاسپورٹ چینج,True
+S03_NADRA08_T4,S03,NADRA,NADRA-08,T4,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT CHANGE,میں چاہتا پاسپورٹ چینج,True
+S03_NADRA09_T1,S03,NADRA,NADRA-09,T1,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT ZAROORAT KIA,کاغذات ضرورت کیا,True
+S03_NADRA09_T2,S03,NADRA,NADRA-09,T2,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT ZAROORAT KIA,کاغذات ضرورت کیا,True
+S03_NADRA09_T3,S03,NADRA,NADRA-09,T3,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT ZAROORAT KIA,کاغذات ضرورت کیا,True
+S03_NADRA09_T4,S03,NADRA,NADRA-09,T4,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT ZAROORAT KIA,کاغذات ضرورت کیا,True
+S03_NADRA10_T1,S03,NADRA,NADRA-10,T1,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S03_NADRA10_T2,S03,NADRA,NADRA-10,T2,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S03_NADRA10_T3,S03,NADRA,NADRA-10,T3,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S03_NADRA10_T4,S03,NADRA,NADRA-10,T4,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S03_TRANS01_T1,S03,TRANS,TRANS-01,T1,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,BUS JANA KARACHI KAHA SE,بس جانا کراچی کہاں سے,True
+S03_TRANS01_T2,S03,TRANS,TRANS-01,T2,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,BUS JANA KARACHI KAHA SE,بس جانا کراچی کہاں سے,True
+S03_TRANS01_T3,S03,TRANS,TRANS-01,T3,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,BUS JANA KARACHI KAHA SE,بس جانا کراچی کہاں سے,True
+S03_TRANS01_T4,S03,TRANS,TRANS-01,T4,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,BUS JANA KARACHI KAHA SE,بس جانا کراچی کہاں سے,True
+S03_TRANS02_T1,S03,TRANS,TRANS-02,T1,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S03_TRANS02_T2,S03,TRANS,TRANS-02,T2,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S03_TRANS02_T3,S03,TRANS,TRANS-02,T3,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S03_TRANS02_T4,S03,TRANS,TRANS-02,T4,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S03_TRANS03_T1,S03,TRANS,TRANS-03,T1,یہ بس کب روانہ ہوگی؟,BUS JANA WAQT KAB,بس جانا وقت کب,True
+S03_TRANS03_T2,S03,TRANS,TRANS-03,T2,یہ بس کب روانہ ہوگی؟,BUS JANA WAQT KAB,بس جانا وقت کب,True
+S03_TRANS03_T3,S03,TRANS,TRANS-03,T3,یہ بس کب روانہ ہوگی؟,BUS JANA WAQT KAB,بس جانا وقت کب,True
+S03_TRANS03_T4,S03,TRANS,TRANS-03,T4,یہ بس کب روانہ ہوگی؟,BUS JANA WAQT KAB,بس جانا وقت کب,True
+S03_TRANS04_T1,S03,TRANS,TRANS-04,T1,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S03_TRANS04_T2,S03,TRANS,TRANS-04,T2,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S03_TRANS04_T3,S03,TRANS,TRANS-04,T3,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S03_TRANS04_T4,S03,TRANS,TRANS-04,T4,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S03_TRANS05_T1,S03,TRANS,TRANS-05,T1,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S03_TRANS05_T2,S03,TRANS,TRANS-05,T2,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S03_TRANS05_T3,S03,TRANS,TRANS-05,T3,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S03_TRANS05_T4,S03,TRANS,TRANS-05,T4,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S03_TRANS06_T1,S03,TRANS,TRANS-06,T1,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S03_TRANS06_T2,S03,TRANS,TRANS-06,T2,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S03_TRANS06_T3,S03,TRANS,TRANS-06,T3,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S03_TRANS06_T4,S03,TRANS,TRANS-06,T4,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S03_TRANS07_T1,S03,TRANS,TRANS-07,T1,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S03_TRANS07_T2,S03,TRANS,TRANS-07,T2,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S03_TRANS07_T3,S03,TRANS,TRANS-07,T3,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S03_TRANS07_T4,S03,TRANS,TRANS-07,T4,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S03_TRANS08_T1,S03,TRANS,TRANS-08,T1,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BUS RAWANA WAQT KAB,بس روانہ وقت کب,False
+S03_TRANS08_T2,S03,TRANS,TRANS-08,T2,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BUS RAWANA WAQT KAB,بس روانہ وقت کب,False
+S03_TRANS08_T3,S03,TRANS,TRANS-08,T3,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BUS RAWANA WAQT KAB,بس روانہ وقت کب,False
+S03_TRANS08_T4,S03,TRANS,TRANS-08,T4,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BUS RAWANA WAQT KAB,بس روانہ وقت کب,False
+S03_TRANS09_T1,S03,TRANS,TRANS-09,T1,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S03_TRANS09_T2,S03,TRANS,TRANS-09,T2,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S03_TRANS09_T3,S03,TRANS,TRANS-09,T3,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S03_TRANS09_T4,S03,TRANS,TRANS-09,T4,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S03_TRANS10_T1,S03,TRANS,TRANS-10,T1,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BUS JAGAH SAHI BATANA,بس جگہ صحیح بتانا,True
+S03_TRANS10_T2,S03,TRANS,TRANS-10,T2,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BUS JAGAH SAHI BATANA,بس جگہ صحیح بتانا,True
+S03_TRANS10_T3,S03,TRANS,TRANS-10,T3,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BUS JAGAH SAHI BATANA,بس جگہ صحیح بتانا,True
+S03_TRANS10_T4,S03,TRANS,TRANS-10,T4,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BUS JAGAH SAHI BATANA,بس جگہ صحیح بتانا,True
+S04_BANK01_T1,S04,BANK,BANK-01,T1,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA BANK ACCOUNT NAYA KHULWANA,میں چاہتا بینک اکاؤنٹ نیا کھلوانا,True
+S04_BANK01_T2,S04,BANK,BANK-01,T2,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA BANK ACCOUNT NAYA KHULWANA,میں چاہتا بینک اکاؤنٹ نیا کھلوانا,True
+S04_BANK01_T3,S04,BANK,BANK-01,T3,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA BANK ACCOUNT NAYA KHULWANA,میں چاہتا بینک اکاؤنٹ نیا کھلوانا,True
+S04_BANK01_T4,S04,BANK,BANK-01,T4,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME CHAHTA BANK ACCOUNT NAYA KHULWANA,میں چاہتا بینک اکاؤنٹ نیا کھلوانا,True
+S04_BANK02_T1,S04,BANK,BANK-02,T1,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S04_BANK02_T2,S04,BANK,BANK-02,T2,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S04_BANK02_T3,S04,BANK,BANK-02,T3,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S04_BANK02_T4,S04,BANK,BANK-02,T4,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,BANK ACCOUNT KHULWANA KAGHZAT ZAROORAT KIA,بینک اکاؤنٹ کھلوانا کاغذات ضرورت کیا,True
+S04_BANK03_T1,S04,BANK,BANK-03,T1,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME CHAHTA FORM ANDAR MADAD,میں چاہتا فارم اندر مدد,True
+S04_BANK03_T2,S04,BANK,BANK-03,T2,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME CHAHTA FORM ANDAR MADAD,میں چاہتا فارم اندر مدد,True
+S04_BANK03_T3,S04,BANK,BANK-03,T3,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME CHAHTA FORM ANDAR MADAD,میں چاہتا فارم اندر مدد,True
+S04_BANK03_T4,S04,BANK,BANK-03,T4,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME CHAHTA FORM ANDAR MADAD,میں چاہتا فارم اندر مدد,True
+S04_BANK04_T1,S04,BANK,BANK-04,T1,مجھے رقم جمع کروانی ہے۔,ME CHAHTA BANK ANDAR PAISE DALWANA,میں چاہتا بینک اندر پیسے ڈلوانا,True
+S04_BANK04_T2,S04,BANK,BANK-04,T2,مجھے رقم جمع کروانی ہے۔,ME CHAHTA BANK ANDAR PAISE DALWANA,میں چاہتا بینک اندر پیسے ڈلوانا,True
+S04_BANK04_T3,S04,BANK,BANK-04,T3,مجھے رقم جمع کروانی ہے۔,ME CHAHTA BANK ANDAR PAISE DALWANA,میں چاہتا بینک اندر پیسے ڈلوانا,True
+S04_BANK04_T4,S04,BANK,BANK-04,T4,مجھے رقم جمع کروانی ہے۔,ME CHAHTA BANK ANDAR PAISE DALWANA,میں چاہتا بینک اندر پیسے ڈلوانا,True
+S04_BANK05_T1,S04,BANK,BANK-05,T1,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S04_BANK05_T2,S04,BANK,BANK-05,T2,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S04_BANK05_T3,S04,BANK,BANK-05,T3,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S04_BANK05_T4,S04,BANK,BANK-05,T4,مجھے رقم نکلوانی ہے۔,ME CHAHTA BANK SE PAISE NIKALWANA,میں چاہتا بینک سے پیسے نکلوانا,True
+S04_BANK06_T1,S04,BANK,BANK-06,T1,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ANDAR PAISE KITNA,میں بینک اندر پیسے کتنا,True
+S04_BANK06_T2,S04,BANK,BANK-06,T2,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ANDAR PAISE KITNA,میں بینک اندر پیسے کتنا,True
+S04_BANK06_T3,S04,BANK,BANK-06,T3,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ANDAR PAISE KITNA,میں بینک اندر پیسے کتنا,True
+S04_BANK06_T4,S04,BANK,BANK-06,T4,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ANDAR PAISE KITNA,میں بینک اندر پیسے کتنا,True
+S04_BANK07_T1,S04,BANK,BANK-07,T1,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S04_BANK07_T2,S04,BANK,BANK-07,T2,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S04_BANK07_T3,S04,BANK,BANK-07,T3,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S04_BANK07_T4,S04,BANK,BANK-07,T4,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S04_BANK08_T1,S04,BANK,BANK-08,T1,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S04_BANK08_T2,S04,BANK,BANK-08,T2,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S04_BANK08_T3,S04,BANK,BANK-08,T3,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S04_BANK08_T4,S04,BANK,BANK-08,T4,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S04_BANK09_T1,S04,BANK,BANK-09,T1,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK PAISE CUT GHALAT,میں بینک پیسے کٹ غلط,True
+S04_BANK09_T2,S04,BANK,BANK-09,T2,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK PAISE CUT GHALAT,میں بینک پیسے کٹ غلط,True
+S04_BANK09_T3,S04,BANK,BANK-09,T3,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK PAISE CUT GHALAT,میں بینک پیسے کٹ غلط,True
+S04_BANK09_T4,S04,BANK,BANK-09,T4,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK PAISE CUT GHALAT,میں بینک پیسے کٹ غلط,True
+S04_BANK10_T1,S04,BANK,BANK-10,T1,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S04_BANK10_T2,S04,BANK,BANK-10,T2,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S04_BANK10_T3,S04,BANK,BANK-10,T3,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S04_BANK10_T4,S04,BANK,BANK-10,T4,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME CHAHTA BANK APP DOWNLOAD,میں چاہتا بینک ایپ ڈاؤنلوڈ,True
+S04_HOSP01_T1,S04,HOSP,HOSP-01,T1,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA,میں فوراً ڈاکٹر جانا,True
+S04_HOSP01_T2,S04,HOSP,HOSP-01,T2,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA,میں فوراً ڈاکٹر جانا,True
+S04_HOSP01_T3,S04,HOSP,HOSP-01,T3,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA,میں فوراً ڈاکٹر جانا,True
+S04_HOSP01_T4,S04,HOSP,HOSP-01,T4,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR JANA,میں فوراً ڈاکٹر جانا,True
+S04_HOSP02_T1,S04,HOSP,HOSP-02,T1,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S04_HOSP02_T2,S04,HOSP,HOSP-02,T2,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S04_HOSP02_T3,S04,HOSP,HOSP-02,T3,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S04_HOSP02_T4,S04,HOSP,HOSP-02,T4,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S04_HOSP03_T1,S04,HOSP,HOSP-03,T1,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S04_HOSP03_T2,S04,HOSP,HOSP-03,T2,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S04_HOSP03_T3,S04,HOSP,HOSP-03,T3,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S04_HOSP03_T4,S04,HOSP,HOSP-03,T4,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE DARD BUHAT,میں سینے درد بہت,True
+S04_HOSP04_T1,S04,HOSP,HOSP-04,T1,میرے پیٹ میں کل سے درد ہو رہا ہے۔,KAL SE ME PET DARD BUHAT,کل سے میں پیٹ درد بہت,True
+S04_HOSP04_T2,S04,HOSP,HOSP-04,T2,میرے پیٹ میں کل سے درد ہو رہا ہے۔,KAL SE ME PET DARD BUHAT,کل سے میں پیٹ درد بہت,True
+S04_HOSP04_T3,S04,HOSP,HOSP-04,T3,میرے پیٹ میں کل سے درد ہو رہا ہے۔,KAL SE ME PET DARD BUHAT,کل سے میں پیٹ درد بہت,True
+S04_HOSP04_T4,S04,HOSP,HOSP-04,T4,میرے پیٹ میں کل سے درد ہو رہا ہے۔,KAL SE ME PET DARD BUHAT,کل سے میں پیٹ درد بہت,True
+S04_HOSP05_T1,S04,HOSP,HOSP-05,T1,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S04_HOSP05_T2,S04,HOSP,HOSP-05,T2,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S04_HOSP05_T3,S04,HOSP,HOSP-05,T3,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S04_HOSP05_T4,S04,HOSP,HOSP-05,T4,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S04_HOSP06_T1,S04,HOSP,HOSP-06,T1,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S04_HOSP06_T2,S04,HOSP,HOSP-06,T2,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S04_HOSP06_T3,S04,HOSP,HOSP-06,T3,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S04_HOSP06_T4,S04,HOSP,HOSP-06,T4,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S04_HOSP07_T1,S04,HOSP,HOSP-07,T1,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S04_HOSP07_T2,S04,HOSP,HOSP-07,T2,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S04_HOSP07_T3,S04,HOSP,HOSP-07,T3,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S04_HOSP07_T4,S04,HOSP,HOSP-07,T4,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S04_HOSP08_T1,S04,HOSP,HOSP-08,T1,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S04_HOSP08_T2,S04,HOSP,HOSP-08,T2,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S04_HOSP08_T3,S04,HOSP,HOSP-08,T3,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S04_HOSP08_T4,S04,HOSP,HOSP-08,T4,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S04_HOSP09_T1,S04,HOSP,HOSP-09,T1,میری رپورٹ کب ملے گی؟,ME REPORT DENA GE KAB,میں رپورٹ دینا گے کب,True
+S04_HOSP09_T2,S04,HOSP,HOSP-09,T2,میری رپورٹ کب ملے گی؟,ME REPORT DENA GE KAB,میں رپورٹ دینا گے کب,True
+S04_HOSP09_T3,S04,HOSP,HOSP-09,T3,میری رپورٹ کب ملے گی؟,ME REPORT DENA GE KAB,میں رپورٹ دینا گے کب,True
+S04_HOSP09_T4,S04,HOSP,HOSP-09,T4,میری رپورٹ کب ملے گی؟,ME REPORT DENA GE KAB,میں رپورٹ دینا گے کب,True
+S04_HOSP10_T1,S04,HOSP,HOSP-10,T1,مجھے دوا کیسے اور کتنی بار لینی ہے؟,DAWAI KHANA KA WAQT OR KITNA,دوائی کھانا کا وقت اور کتنا,True
+S04_HOSP10_T2,S04,HOSP,HOSP-10,T2,مجھے دوا کیسے اور کتنی بار لینی ہے؟,DAWAI KHANA KA WAQT OR KITNA,دوائی کھانا کا وقت اور کتنا,True
+S04_HOSP10_T3,S04,HOSP,HOSP-10,T3,مجھے دوا کیسے اور کتنی بار لینی ہے؟,DAWAI KHANA KA WAQT OR KITNA,دوائی کھانا کا وقت اور کتنا,True
+S04_HOSP10_T4,S04,HOSP,HOSP-10,T4,مجھے دوا کیسے اور کتنی بار لینی ہے؟,DAWAI KHANA KA WAQT OR KITNA,دوائی کھانا کا وقت اور کتنا,True
+S04_NADRA01_T1,S04,NADRA,NADRA-01,T1,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S04_NADRA01_T2,S04,NADRA,NADRA-01,T2,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S04_NADRA01_T3,S04,NADRA,NADRA-01,T3,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S04_NADRA01_T4,S04,NADRA,NADRA-01,T4,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S04_NADRA02_T1,S04,NADRA,NADRA-02,T1,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S04_NADRA02_T2,S04,NADRA,NADRA-02,T2,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S04_NADRA02_T3,S04,NADRA,NADRA-02,T3,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S04_NADRA02_T4,S04,NADRA,NADRA-02,T4,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S04_NADRA03_T1,S04,NADRA,NADRA-03,T1,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CHAHTA CNIC DOBARA BANWANA,میں چاہتا شناختی_کارڈ دوبارہ بنوانا,True
+S04_NADRA03_T2,S04,NADRA,NADRA-03,T2,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CHAHTA CNIC DOBARA BANWANA,میں چاہتا شناختی_کارڈ دوبارہ بنوانا,True
+S04_NADRA03_T3,S04,NADRA,NADRA-03,T3,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CHAHTA CNIC DOBARA BANWANA,میں چاہتا شناختی_کارڈ دوبارہ بنوانا,True
+S04_NADRA03_T4,S04,NADRA,NADRA-03,T4,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CHAHTA CNIC DOBARA BANWANA,میں چاہتا شناختی_کارڈ دوبارہ بنوانا,True
+S04_NADRA04_T1,S04,NADRA,NADRA-04,T1,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL KARWANA,میں نام غلط میں چاہتا تبدیل کروانا,True
+S04_NADRA04_T2,S04,NADRA,NADRA-04,T2,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL KARWANA,میں نام غلط میں چاہتا تبدیل کروانا,True
+S04_NADRA04_T3,S04,NADRA,NADRA-04,T3,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL KARWANA,میں نام غلط میں چاہتا تبدیل کروانا,True
+S04_NADRA04_T4,S04,NADRA,NADRA-04,T4,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT ME CHAHTA TABDEEL KARWANA,میں نام غلط میں چاہتا تبدیل کروانا,True
+S04_NADRA05_T1,S04,NADRA,NADRA-05,T1,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S04_NADRA05_T2,S04,NADRA,NADRA-05,T2,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S04_NADRA05_T3,S04,NADRA,NADRA-05,T3,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S04_NADRA05_T4,S04,NADRA,NADRA-05,T4,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME CHAHTA PATA TABDEEL,میں چاہتا پتہ تبدیل,True
+S04_NADRA06_T1,S04,NADRA,NADRA-06,T1,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S04_NADRA06_T2,S04,NADRA,NADRA-06,T2,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S04_NADRA06_T3,S04,NADRA,NADRA-06,T3,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S04_NADRA06_T4,S04,NADRA,NADRA-06,T4,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME CHAHTA FRC CERTIFICATE,میں چاہتا ایف_آر_سی سرٹیفکیٹ,True
+S04_NADRA07_T1,S04,NADRA,NADRA-07,T1,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT,میں چاہتا نیا پاسپورٹ,True
+S04_NADRA07_T2,S04,NADRA,NADRA-07,T2,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT,میں چاہتا نیا پاسپورٹ,True
+S04_NADRA07_T3,S04,NADRA,NADRA-07,T3,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT,میں چاہتا نیا پاسپورٹ,True
+S04_NADRA07_T4,S04,NADRA,NADRA-07,T4,مجھے نیا پاسپورٹ بنوانا ہے۔,ME CHAHTA NAYA PASSPORT,میں چاہتا نیا پاسپورٹ,True
+S04_NADRA08_T1,S04,NADRA,NADRA-08,T1,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT DOBARA BANWANA,میں چاہتا پاسپورٹ دوبارہ بنوانا,True
+S04_NADRA08_T2,S04,NADRA,NADRA-08,T2,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT DOBARA BANWANA,میں چاہتا پاسپورٹ دوبارہ بنوانا,True
+S04_NADRA08_T3,S04,NADRA,NADRA-08,T3,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT DOBARA BANWANA,میں چاہتا پاسپورٹ دوبارہ بنوانا,True
+S04_NADRA08_T4,S04,NADRA,NADRA-08,T4,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME CHAHTA PASSPORT DOBARA BANWANA,میں چاہتا پاسپورٹ دوبارہ بنوانا,True
+S04_NADRA09_T1,S04,NADRA,NADRA-09,T1,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT KONSA CHAHTA,کاغذات کون_سا چاہتا,True
+S04_NADRA09_T2,S04,NADRA,NADRA-09,T2,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT KONSA CHAHTA,کاغذات کون_سا چاہتا,True
+S04_NADRA09_T3,S04,NADRA,NADRA-09,T3,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT KONSA CHAHTA,کاغذات کون_سا چاہتا,True
+S04_NADRA09_T4,S04,NADRA,NADRA-09,T4,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KAGHZAT KONSA CHAHTA,کاغذات کون_سا چاہتا,True
+S04_NADRA10_T1,S04,NADRA,NADRA-10,T1,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S04_NADRA10_T2,S04,NADRA,NADRA-10,T2,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S04_NADRA10_T3,S04,NADRA,NADRA-10,T3,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S04_NADRA10_T4,S04,NADRA,NADRA-10,T4,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S04_TRANS01_T1,S04,TRANS,TRANS-01,T1,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KAHA SE,کراچی جانا بس کہاں سے,True
+S04_TRANS01_T2,S04,TRANS,TRANS-01,T2,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KAHA SE,کراچی جانا بس کہاں سے,True
+S04_TRANS01_T3,S04,TRANS,TRANS-01,T3,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KAHA SE,کراچی جانا بس کہاں سے,True
+S04_TRANS01_T4,S04,TRANS,TRANS-01,T4,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KAHA SE,کراچی جانا بس کہاں سے,True
+S04_TRANS02_T1,S04,TRANS,TRANS-02,T1,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S04_TRANS02_T2,S04,TRANS,TRANS-02,T2,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S04_TRANS02_T3,S04,TRANS,TRANS-02,T3,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S04_TRANS02_T4,S04,TRANS,TRANS-02,T4,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S04_TRANS03_T1,S04,TRANS,TRANS-03,T1,یہ بس کب روانہ ہوگی؟,BUS RAWANA WAQT KAB,بس روانہ وقت کب,True
+S04_TRANS03_T2,S04,TRANS,TRANS-03,T2,یہ بس کب روانہ ہوگی؟,BUS RAWANA WAQT KAB,بس روانہ وقت کب,True
+S04_TRANS03_T3,S04,TRANS,TRANS-03,T3,یہ بس کب روانہ ہوگی؟,BUS RAWANA WAQT KAB,بس روانہ وقت کب,True
+S04_TRANS03_T4,S04,TRANS,TRANS-03,T4,یہ بس کب روانہ ہوگی؟,BUS RAWANA WAQT KAB,بس روانہ وقت کب,True
+S04_TRANS04_T1,S04,TRANS,TRANS-04,T1,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S04_TRANS04_T2,S04,TRANS,TRANS-04,T2,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S04_TRANS04_T3,S04,TRANS,TRANS-04,T3,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S04_TRANS04_T4,S04,TRANS,TRANS-04,T4,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S04_TRANS05_T1,S04,TRANS,TRANS-05,T1,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S04_TRANS05_T2,S04,TRANS,TRANS-05,T2,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S04_TRANS05_T3,S04,TRANS,TRANS-05,T3,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S04_TRANS05_T4,S04,TRANS,TRANS-05,T4,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET KHAREEDNA,میں چاہتا ایک ٹکٹ خریدنا,True
+S04_TRANS06_T1,S04,TRANS,TRANS-06,T1,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S04_TRANS06_T2,S04,TRANS,TRANS-06,T2,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S04_TRANS06_T3,S04,TRANS,TRANS-06,T3,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S04_TRANS06_T4,S04,TRANS,TRANS-06,T4,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S04_TRANS07_T1,S04,TRANS,TRANS-07,T1,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S04_TRANS07_T2,S04,TRANS,TRANS-07,T2,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S04_TRANS07_T3,S04,TRANS,TRANS-07,T3,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S04_TRANS07_T4,S04,TRANS,TRANS-07,T4,مجھے یہاں اترنا ہے۔,ME CHAHTA YAHA UTARNA,میں چاہتا یہاں اترنا,True
+S04_TRANS08_T1,S04,TRANS,TRANS-08,T1,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM ME MANZIL QAREEB ME BATANA,براہ_کرم میں منزل قریب میں بتانا,True
+S04_TRANS08_T2,S04,TRANS,TRANS-08,T2,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM ME MANZIL QAREEB ME BATANA,براہ_کرم میں منزل قریب میں بتانا,True
+S04_TRANS08_T3,S04,TRANS,TRANS-08,T3,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM ME MANZIL QAREEB ME BATANA,براہ_کرم میں منزل قریب میں بتانا,True
+S04_TRANS08_T4,S04,TRANS,TRANS-08,T4,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM ME MANZIL QAREEB ME BATANA,براہ_کرم میں منزل قریب میں بتانا,True
+S04_TRANS09_T1,S04,TRANS,TRANS-09,T1,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S04_TRANS09_T2,S04,TRANS,TRANS-09,T2,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S04_TRANS09_T3,S04,TRANS,TRANS-09,T3,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S04_TRANS09_T4,S04,TRANS,TRANS-09,T4,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S04_TRANS10_T1,S04,TRANS,TRANS-10,T1,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM BUS JAGAH SAHI BATANA,براہ_کرم بس جگہ صحیح بتانا,True
+S04_TRANS10_T2,S04,TRANS,TRANS-10,T2,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM BUS JAGAH SAHI BATANA,براہ_کرم بس جگہ صحیح بتانا,True
+S04_TRANS10_T3,S04,TRANS,TRANS-10,T3,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM BUS JAGAH SAHI BATANA,براہ_کرم بس جگہ صحیح بتانا,True
+S04_TRANS10_T4,S04,TRANS,TRANS-10,T4,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM BUS JAGAH SAHI BATANA,براہ_کرم بس جگہ صحیح بتانا,True
+S07_BANK01_T1,S07,BANK,BANK-01,T1,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT KHULWANA,میں نیا بینک اکاؤنٹ کھلوانا,True
+S07_BANK01_T2,S07,BANK,BANK-01,T2,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT KHULWANA,میں نیا بینک اکاؤنٹ کھلوانا,True
+S07_BANK01_T3,S07,BANK,BANK-01,T3,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT KHULWANA,میں نیا بینک اکاؤنٹ کھلوانا,True
+S07_BANK01_T4,S07,BANK,BANK-01,T4,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT KHULWANA,میں نیا بینک اکاؤنٹ کھلوانا,True
+S07_BANK02_T1,S07,BANK,BANK-02,T1,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ACCOUNT KHULWANA KAGHZAT KONSA CHAHTA,اکاؤنٹ کھلوانا کاغذات کون_سا چاہتا,True
+S07_BANK02_T2,S07,BANK,BANK-02,T2,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ACCOUNT KHULWANA KAGHZAT KONSA CHAHTA,اکاؤنٹ کھلوانا کاغذات کون_سا چاہتا,True
+S07_BANK02_T3,S07,BANK,BANK-02,T3,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ACCOUNT KHULWANA KAGHZAT KONSA CHAHTA,اکاؤنٹ کھلوانا کاغذات کون_سا چاہتا,True
+S07_BANK02_T4,S07,BANK,BANK-02,T4,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,ACCOUNT KHULWANA KAGHZAT KONSA CHAHTA,اکاؤنٹ کھلوانا کاغذات کون_سا چاہتا,True
+S07_BANK03_T1,S07,BANK,BANK-03,T1,مجھے یہ فارم بھرنے میں مدد چاہیے۔,FORM MADAD,فارم مدد,True
+S07_BANK03_T2,S07,BANK,BANK-03,T2,مجھے یہ فارم بھرنے میں مدد چاہیے۔,FORM MADAD,فارم مدد,True
+S07_BANK03_T3,S07,BANK,BANK-03,T3,مجھے یہ فارم بھرنے میں مدد چاہیے۔,FORM MADAD,فارم مدد,True
+S07_BANK03_T4,S07,BANK,BANK-03,T4,مجھے یہ فارم بھرنے میں مدد چاہیے۔,FORM MADAD,فارم مدد,True
+S07_BANK04_T1,S07,BANK,BANK-04,T1,مجھے رقم جمع کروانی ہے۔,ME PAISE DALWANA,میں پیسے ڈلوانا,True
+S07_BANK04_T2,S07,BANK,BANK-04,T2,مجھے رقم جمع کروانی ہے۔,ME PAISE DALWANA,میں پیسے ڈلوانا,True
+S07_BANK04_T3,S07,BANK,BANK-04,T3,مجھے رقم جمع کروانی ہے۔,ME PAISE DALWANA,میں پیسے ڈلوانا,True
+S07_BANK04_T4,S07,BANK,BANK-04,T4,مجھے رقم جمع کروانی ہے۔,ME PAISE DALWANA,میں پیسے ڈلوانا,True
+S07_BANK05_T1,S07,BANK,BANK-05,T1,مجھے رقم نکلوانی ہے۔,ME PAISE NIKALWANA,میں پیسے نکلوانا,True
+S07_BANK05_T2,S07,BANK,BANK-05,T2,مجھے رقم نکلوانی ہے۔,ME PAISE NIKALWANA,میں پیسے نکلوانا,True
+S07_BANK05_T3,S07,BANK,BANK-05,T3,مجھے رقم نکلوانی ہے۔,ME PAISE NIKALWANA,میں پیسے نکلوانا,True
+S07_BANK05_T4,S07,BANK,BANK-05,T4,مجھے رقم نکلوانی ہے۔,ME PAISE NIKALWANA,میں پیسے نکلوانا,True
+S07_BANK06_T1,S07,BANK,BANK-06,T1,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ACCOUNT ANDAR PAISE KITNA,میں بینک اکاؤنٹ اندر پیسے کتنا,True
+S07_BANK06_T2,S07,BANK,BANK-06,T2,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ACCOUNT ANDAR PAISE KITNA,میں بینک اکاؤنٹ اندر پیسے کتنا,True
+S07_BANK06_T3,S07,BANK,BANK-06,T3,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ACCOUNT ANDAR PAISE KITNA,میں بینک اکاؤنٹ اندر پیسے کتنا,True
+S07_BANK06_T4,S07,BANK,BANK-06,T4,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME BANK ACCOUNT ANDAR PAISE KITNA,میں بینک اکاؤنٹ اندر پیسے کتنا,True
+S07_BANK07_T1,S07,BANK,BANK-07,T1,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KAM NAHI,میں اے_ٹی_ایم_کارڈ کام نہیں,True
+S07_BANK07_T2,S07,BANK,BANK-07,T2,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KAM NAHI,میں اے_ٹی_ایم_کارڈ کام نہیں,True
+S07_BANK07_T3,S07,BANK,BANK-07,T3,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KAM NAHI,میں اے_ٹی_ایم_کارڈ کام نہیں,True
+S07_BANK07_T4,S07,BANK,BANK-07,T4,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KAM NAHI,میں اے_ٹی_ایم_کارڈ کام نہیں,True
+S07_BANK08_T1,S07,BANK,BANK-08,T1,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S07_BANK08_T2,S07,BANK,BANK-08,T2,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S07_BANK08_T3,S07,BANK,BANK-08,T3,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S07_BANK08_T4,S07,BANK,BANK-08,T4,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S07_BANK09_T1,S07,BANK,BANK-09,T1,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S07_BANK09_T2,S07,BANK,BANK-09,T2,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S07_BANK09_T3,S07,BANK,BANK-09,T3,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S07_BANK09_T4,S07,BANK,BANK-09,T4,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME BANK ACCOUNT PAISE GHALAT CUT,میں بینک اکاؤنٹ پیسے غلط کٹ,True
+S07_BANK10_T1,S07,BANK,BANK-10,T1,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME DIGITAL BANK SHURU,میں ڈیجیٹل بینک شروع,True
+S07_BANK10_T2,S07,BANK,BANK-10,T2,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME DIGITAL BANK SHURU,میں ڈیجیٹل بینک شروع,True
+S07_BANK10_T3,S07,BANK,BANK-10,T3,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME DIGITAL BANK SHURU,میں ڈیجیٹل بینک شروع,True
+S07_BANK10_T4,S07,BANK,BANK-10,T4,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME DIGITAL BANK SHURU,میں ڈیجیٹل بینک شروع,True
+S07_HOSP01_T1,S07,HOSP,HOSP-01,T1,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S07_HOSP01_T2,S07,HOSP,HOSP-01,T2,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S07_HOSP01_T3,S07,HOSP,HOSP-01,T3,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S07_HOSP01_T4,S07,HOSP,HOSP-01,T4,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S07_HOSP02_T1,S07,HOSP,HOSP-02,T1,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S07_HOSP02_T2,S07,HOSP,HOSP-02,T2,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S07_HOSP02_T3,S07,HOSP,HOSP-02,T3,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S07_HOSP02_T4,S07,HOSP,HOSP-02,T4,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S07_HOSP03_T1,S07,HOSP,HOSP-03,T1,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR BUHAT DARD,میں سینے اندر بہت درد,True
+S07_HOSP03_T2,S07,HOSP,HOSP-03,T2,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR BUHAT DARD,میں سینے اندر بہت درد,True
+S07_HOSP03_T3,S07,HOSP,HOSP-03,T3,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR BUHAT DARD,میں سینے اندر بہت درد,True
+S07_HOSP03_T4,S07,HOSP,HOSP-03,T4,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR BUHAT DARD,میں سینے اندر بہت درد,True
+S07_HOSP04_T1,S07,HOSP,HOSP-04,T1,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S07_HOSP04_T2,S07,HOSP,HOSP-04,T2,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S07_HOSP04_T3,S07,HOSP,HOSP-04,T3,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S07_HOSP04_T4,S07,HOSP,HOSP-04,T4,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD BUHAT,میں کل سے پیٹ درد بہت,True
+S07_HOSP05_T1,S07,HOSP,HOSP-05,T1,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S07_HOSP05_T2,S07,HOSP,HOSP-05,T2,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S07_HOSP05_T3,S07,HOSP,HOSP-05,T3,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S07_HOSP05_T4,S07,HOSP,HOSP-05,T4,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S07_HOSP06_T1,S07,HOSP,HOSP-06,T1,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S07_HOSP06_T2,S07,HOSP,HOSP-06,T2,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S07_HOSP06_T3,S07,HOSP,HOSP-06,T3,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S07_HOSP06_T4,S07,HOSP,HOSP-06,T4,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S07_HOSP07_T1,S07,HOSP,HOSP-07,T1,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S07_HOSP07_T2,S07,HOSP,HOSP-07,T2,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S07_HOSP07_T3,S07,HOSP,HOSP-07,T3,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S07_HOSP07_T4,S07,HOSP,HOSP-07,T4,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI ALLERGY,میں یہ دوائی الرجی,True
+S07_HOSP08_T1,S07,HOSP,HOSP-08,T1,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S07_HOSP08_T2,S07,HOSP,HOSP-08,T2,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S07_HOSP08_T3,S07,HOSP,HOSP-08,T3,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S07_HOSP08_T4,S07,HOSP,HOSP-08,T4,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE ISTAMAL,میں یہ دوائی پہلے استعمال,True
+S07_HOSP09_T1,S07,HOSP,HOSP-09,T1,میری رپورٹ کب ملے گی؟,ME REPORT KAB DENA GE,میں رپورٹ کب دینا گے,True
+S07_HOSP09_T2,S07,HOSP,HOSP-09,T2,میری رپورٹ کب ملے گی؟,ME REPORT KAB DENA GE,میں رپورٹ کب دینا گے,True
+S07_HOSP09_T3,S07,HOSP,HOSP-09,T3,میری رپورٹ کب ملے گی؟,ME REPORT KAB DENA GE,میں رپورٹ کب دینا گے,True
+S07_HOSP09_T4,S07,HOSP,HOSP-09,T4,میری رپورٹ کب ملے گی؟,ME REPORT KAB DENA GE,میں رپورٹ کب دینا گے,True
+S07_HOSP10_T1,S07,HOSP,HOSP-10,T1,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME YE DAWAI SUBAH KAB SHAM KAB OR KHANA KITNA,میں یہ دوائی صبح کب شام کب اور کھانا کتنا,True
+S07_HOSP10_T2,S07,HOSP,HOSP-10,T2,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME YE DAWAI SUBAH KAB SHAM KAB OR KHANA KITNA,میں یہ دوائی صبح کب شام کب اور کھانا کتنا,True
+S07_HOSP10_T3,S07,HOSP,HOSP-10,T3,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME YE DAWAI SUBAH KAB SHAM KAB OR KHANA KITNA,میں یہ دوائی صبح کب شام کب اور کھانا کتنا,True
+S07_HOSP10_T4,S07,HOSP,HOSP-10,T4,مجھے دوا کیسے اور کتنی بار لینی ہے؟,ME YE DAWAI SUBAH KAB SHAM KAB OR KHANA KITNA,میں یہ دوائی صبح کب شام کب اور کھانا کتنا,True
+S07_NADRA01_T1,S07,NADRA,NADRA-01,T1,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC CHAHTA,میں نیا شناختی_کارڈ چاہتا,True
+S07_NADRA01_T2,S07,NADRA,NADRA-01,T2,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC CHAHTA,میں نیا شناختی_کارڈ چاہتا,True
+S07_NADRA01_T3,S07,NADRA,NADRA-01,T3,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC CHAHTA,میں نیا شناختی_کارڈ چاہتا,True
+S07_NADRA01_T4,S07,NADRA,NADRA-01,T4,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC CHAHTA,میں نیا شناختی_کارڈ چاہتا,True
+S07_NADRA02_T1,S07,NADRA,NADRA-02,T1,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S07_NADRA02_T2,S07,NADRA,NADRA-02,T2,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S07_NADRA02_T3,S07,NADRA,NADRA-02,T3,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S07_NADRA02_T4,S07,NADRA,NADRA-02,T4,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S07_NADRA03_T1,S07,NADRA,NADRA-03,T1,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S07_NADRA03_T2,S07,NADRA,NADRA-03,T2,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S07_NADRA03_T3,S07,NADRA,NADRA-03,T3,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S07_NADRA03_T4,S07,NADRA,NADRA-03,T4,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S07_NADRA04_T1,S07,NADRA,NADRA-04,T1,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM CNIC ANDAR GHALAT ME TABDEEL CHAHTA,میں نام شناختی_کارڈ اندر غلط میں تبدیل چاہتا,True
+S07_NADRA04_T2,S07,NADRA,NADRA-04,T2,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM CNIC ANDAR GHALAT ME TABDEEL CHAHTA,میں نام شناختی_کارڈ اندر غلط میں تبدیل چاہتا,True
+S07_NADRA04_T3,S07,NADRA,NADRA-04,T3,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM CNIC ANDAR GHALAT ME TABDEEL CHAHTA,میں نام شناختی_کارڈ اندر غلط میں تبدیل چاہتا,True
+S07_NADRA04_T4,S07,NADRA,NADRA-04,T4,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM CNIC ANDAR GHALAT ME TABDEEL CHAHTA,میں نام شناختی_کارڈ اندر غلط میں تبدیل چاہتا,True
+S07_NADRA05_T1,S07,NADRA,NADRA-05,T1,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME APNA PATA TABDEEL,میں اپنا پتہ تبدیل,True
+S07_NADRA05_T2,S07,NADRA,NADRA-05,T2,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME APNA PATA TABDEEL,میں اپنا پتہ تبدیل,True
+S07_NADRA05_T3,S07,NADRA,NADRA-05,T3,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME APNA PATA TABDEEL,میں اپنا پتہ تبدیل,True
+S07_NADRA05_T4,S07,NADRA,NADRA-05,T4,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME APNA PATA TABDEEL,میں اپنا پتہ تبدیل,True
+S07_NADRA06_T1,S07,NADRA,NADRA-06,T1,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S07_NADRA06_T2,S07,NADRA,NADRA-06,T2,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S07_NADRA06_T3,S07,NADRA,NADRA-06,T3,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S07_NADRA06_T4,S07,NADRA,NADRA-06,T4,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S07_NADRA07_T1,S07,NADRA,NADRA-07,T1,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT CHAHTA,میں نیا پاسپورٹ چاہتا,True
+S07_NADRA07_T2,S07,NADRA,NADRA-07,T2,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT CHAHTA,میں نیا پاسپورٹ چاہتا,True
+S07_NADRA07_T3,S07,NADRA,NADRA-07,T3,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT CHAHTA,میں نیا پاسپورٹ چاہتا,True
+S07_NADRA07_T4,S07,NADRA,NADRA-07,T4,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT CHAHTA,میں نیا پاسپورٹ چاہتا,True
+S07_NADRA08_T1,S07,NADRA,NADRA-08,T1,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S07_NADRA08_T2,S07,NADRA,NADRA-08,T2,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S07_NADRA08_T3,S07,NADRA,NADRA-08,T3,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S07_NADRA08_T4,S07,NADRA,NADRA-08,T4,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S07_NADRA09_T1,S07,NADRA,NADRA-09,T1,اس کام کے لیے کون سے کاغذات درکار ہیں؟,ISKE LIYE KAGHZAT KONSA CHAHTA,اس_کے لیے کاغذات کون_سا چاہتا,True
+S07_NADRA09_T2,S07,NADRA,NADRA-09,T2,اس کام کے لیے کون سے کاغذات درکار ہیں؟,ISKE LIYE KAGHZAT KONSA CHAHTA,اس_کے لیے کاغذات کون_سا چاہتا,True
+S07_NADRA09_T3,S07,NADRA,NADRA-09,T3,اس کام کے لیے کون سے کاغذات درکار ہیں؟,ISKE LIYE KAGHZAT KONSA CHAHTA,اس_کے لیے کاغذات کون_سا چاہتا,True
+S07_NADRA09_T4,S07,NADRA,NADRA-09,T4,اس کام کے لیے کون سے کاغذات درکار ہیں؟,ISKE LIYE KAGHZAT KONSA CHAHTA,اس_کے لیے کاغذات کون_سا چاہتا,True
+S07_NADRA10_T1,S07,NADRA,NADRA-10,T1,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KAM SAHI NAHI,میں بایومیٹرک کام صحیح نہیں,True
+S07_NADRA10_T2,S07,NADRA,NADRA-10,T2,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KAM SAHI NAHI,میں بایومیٹرک کام صحیح نہیں,True
+S07_NADRA10_T3,S07,NADRA,NADRA-10,T3,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KAM SAHI NAHI,میں بایومیٹرک کام صحیح نہیں,True
+S07_NADRA10_T4,S07,NADRA,NADRA-10,T4,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KAM SAHI NAHI,میں بایومیٹرک کام صحیح نہیں,True
+S07_TRANS01_T1,S07,TRANS,TRANS-01,T1,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,ME KARACHI JANA CHAHTA KARACHI BUS KONSA JANA,میں کراچی جانا چاہتا کراچی بس کون_سا جانا,True
+S07_TRANS01_T2,S07,TRANS,TRANS-01,T2,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,ME KARACHI JANA CHAHTA KARACHI BUS KONSA JANA,میں کراچی جانا چاہتا کراچی بس کون_سا جانا,True
+S07_TRANS01_T3,S07,TRANS,TRANS-01,T3,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,ME KARACHI JANA CHAHTA KARACHI BUS KONSA JANA,میں کراچی جانا چاہتا کراچی بس کون_سا جانا,True
+S07_TRANS01_T4,S07,TRANS,TRANS-01,T4,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,ME KARACHI JANA CHAHTA KARACHI BUS KONSA JANA,میں کراچی جانا چاہتا کراچی بس کون_سا جانا,True
+S07_TRANS02_T1,S07,TRANS,TRANS-02,T1,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S07_TRANS02_T2,S07,TRANS,TRANS-02,T2,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S07_TRANS02_T3,S07,TRANS,TRANS-02,T3,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S07_TRANS02_T4,S07,TRANS,TRANS-02,T4,یہ بس کہاں جائے گی؟,YE BUS JANA KAHA,یہ بس جانا کہاں,True
+S07_TRANS03_T1,S07,TRANS,TRANS-03,T1,یہ بس کب روانہ ہوگی؟,YE BUS KAB RAWANA,یہ بس کب روانہ,True
+S07_TRANS03_T2,S07,TRANS,TRANS-03,T2,یہ بس کب روانہ ہوگی؟,YE BUS KAB RAWANA,یہ بس کب روانہ,True
+S07_TRANS03_T3,S07,TRANS,TRANS-03,T3,یہ بس کب روانہ ہوگی؟,YE BUS KAB RAWANA,یہ بس کب روانہ,True
+S07_TRANS03_T4,S07,TRANS,TRANS-03,T4,یہ بس کب روانہ ہوگی؟,YE BUS KAB RAWANA,یہ بس کب روانہ,True
+S07_TRANS04_T1,S07,TRANS,TRANS-04,T1,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S07_TRANS04_T2,S07,TRANS,TRANS-04,T2,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S07_TRANS04_T3,S07,TRANS,TRANS-04,T3,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S07_TRANS04_T4,S07,TRANS,TRANS-04,T4,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S07_TRANS05_T1,S07,TRANS,TRANS-05,T1,مجھے ایک ٹکٹ چاہیے۔,ME EK TICKET CHAHTA,میں ایک ٹکٹ چاہتا,True
+S07_TRANS05_T2,S07,TRANS,TRANS-05,T2,مجھے ایک ٹکٹ چاہیے۔,ME EK TICKET CHAHTA,میں ایک ٹکٹ چاہتا,True
+S07_TRANS05_T3,S07,TRANS,TRANS-05,T3,مجھے ایک ٹکٹ چاہیے۔,ME EK TICKET CHAHTA,میں ایک ٹکٹ چاہتا,True
+S07_TRANS05_T4,S07,TRANS,TRANS-05,T4,مجھے ایک ٹکٹ چاہیے۔,ME EK TICKET CHAHTA,میں ایک ٹکٹ چاہتا,True
+S07_TRANS06_T1,S07,TRANS,TRANS-06,T1,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S07_TRANS06_T2,S07,TRANS,TRANS-06,T2,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S07_TRANS06_T3,S07,TRANS,TRANS-06,T3,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S07_TRANS06_T4,S07,TRANS,TRANS-06,T4,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S07_TRANS07_T1,S07,TRANS,TRANS-07,T1,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S07_TRANS07_T2,S07,TRANS,TRANS-07,T2,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S07_TRANS07_T3,S07,TRANS,TRANS-07,T3,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S07_TRANS07_T4,S07,TRANS,TRANS-07,T4,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S07_TRANS08_T1,S07,TRANS,TRANS-08,T1,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM JANA ME MANZIL AYE ME BATANA,براہ_کرم جانا میں منزل آئے میں بتانا,True
+S07_TRANS08_T2,S07,TRANS,TRANS-08,T2,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM JANA ME MANZIL AYE ME BATANA,براہ_کرم جانا میں منزل آئے میں بتانا,True
+S07_TRANS08_T3,S07,TRANS,TRANS-08,T3,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM JANA ME MANZIL AYE ME BATANA,براہ_کرم جانا میں منزل آئے میں بتانا,True
+S07_TRANS08_T4,S07,TRANS,TRANS-08,T4,براہِ کرم منزل آنے پر مجھے بتا دیں۔,BARAH_E_KARAM JANA ME MANZIL AYE ME BATANA,براہ_کرم جانا میں منزل آئے میں بتانا,True
+S07_TRANS09_T1,S07,TRANS,TRANS-09,T1,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S07_TRANS09_T2,S07,TRANS,TRANS-09,T2,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S07_TRANS09_T3,S07,TRANS,TRANS-09,T3,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S07_TRANS09_T4,S07,TRANS,TRANS-09,T4,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S07_TRANS10_T1,S07,TRANS,TRANS-10,T1,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM ME SAHI BUS KI JAGAH BATANA,براہ_کرم میں صحیح بس کی جگہ بتانا,True
+S07_TRANS10_T2,S07,TRANS,TRANS-10,T2,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM ME SAHI BUS KI JAGAH BATANA,براہ_کرم میں صحیح بس کی جگہ بتانا,True
+S07_TRANS10_T3,S07,TRANS,TRANS-10,T3,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM ME SAHI BUS KI JAGAH BATANA,براہ_کرم میں صحیح بس کی جگہ بتانا,True
+S07_TRANS10_T4,S07,TRANS,TRANS-10,T4,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM ME SAHI BUS KI JAGAH BATANA,براہ_کرم میں صحیح بس کی جگہ بتانا,True
+S08_BANK01_T1,S08,BANK,BANK-01,T1,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT,میں نیا بینک اکاؤنٹ,True
+S08_BANK01_T2,S08,BANK,BANK-01,T2,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT,میں نیا بینک اکاؤنٹ,True
+S08_BANK01_T3,S08,BANK,BANK-01,T3,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT,میں نیا بینک اکاؤنٹ,True
+S08_BANK01_T4,S08,BANK,BANK-01,T4,مجھے نیا بینک اکاؤنٹ کھلوانا ہے۔,ME NAYA BANK ACCOUNT,میں نیا بینک اکاؤنٹ,True
+S08_BANK02_T1,S08,BANK,BANK-02,T1,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,NAYA BANK ACCOUNT KHULWANA ANDAR KAGHZAT ZAROORAT KIA,نیا بینک اکاؤنٹ کھلوانا اندر کاغذات ضرورت کیا,True
+S08_BANK02_T2,S08,BANK,BANK-02,T2,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,NAYA BANK ACCOUNT KHULWANA ANDAR KAGHZAT ZAROORAT KIA,نیا بینک اکاؤنٹ کھلوانا اندر کاغذات ضرورت کیا,True
+S08_BANK02_T3,S08,BANK,BANK-02,T3,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,NAYA BANK ACCOUNT KHULWANA ANDAR KAGHZAT ZAROORAT KIA,نیا بینک اکاؤنٹ کھلوانا اندر کاغذات ضرورت کیا,True
+S08_BANK02_T4,S08,BANK,BANK-02,T4,اکاؤنٹ کھولنے کے لیے کون سے کاغذات چاہیے؟,NAYA BANK ACCOUNT KHULWANA ANDAR KAGHZAT ZAROORAT KIA,نیا بینک اکاؤنٹ کھلوانا اندر کاغذات ضرورت کیا,True
+S08_BANK03_T1,S08,BANK,BANK-03,T1,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM MADAD,میں فارم مدد,True
+S08_BANK03_T2,S08,BANK,BANK-03,T2,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM MADAD,میں فارم مدد,True
+S08_BANK03_T3,S08,BANK,BANK-03,T3,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM MADAD,میں فارم مدد,True
+S08_BANK03_T4,S08,BANK,BANK-03,T4,مجھے یہ فارم بھرنے میں مدد چاہیے۔,ME FORM MADAD,میں فارم مدد,True
+S08_BANK04_T1,S08,BANK,BANK-04,T1,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S08_BANK04_T2,S08,BANK,BANK-04,T2,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S08_BANK04_T3,S08,BANK,BANK-04,T3,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S08_BANK04_T4,S08,BANK,BANK-04,T4,مجھے رقم جمع کروانی ہے۔,ME BANK ANDAR PAISE DALWANA,میں بینک اندر پیسے ڈلوانا,True
+S08_BANK05_T1,S08,BANK,BANK-05,T1,مجھے رقم نکلوانی ہے۔,ME BANK PAISE NIKALWANA,میں بینک پیسے نکلوانا,True
+S08_BANK05_T2,S08,BANK,BANK-05,T2,مجھے رقم نکلوانی ہے۔,ME BANK PAISE NIKALWANA,میں بینک پیسے نکلوانا,True
+S08_BANK05_T3,S08,BANK,BANK-05,T3,مجھے رقم نکلوانی ہے۔,ME BANK PAISE NIKALWANA,میں بینک پیسے نکلوانا,True
+S08_BANK05_T4,S08,BANK,BANK-05,T4,مجھے رقم نکلوانی ہے۔,ME BANK PAISE NIKALWANA,میں بینک پیسے نکلوانا,True
+S08_BANK06_T1,S08,BANK,BANK-06,T1,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME ACCOUNT ANDAR PAISE KITNA,میں اکاؤنٹ اندر پیسے کتنا,True
+S08_BANK06_T2,S08,BANK,BANK-06,T2,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME ACCOUNT ANDAR PAISE KITNA,میں اکاؤنٹ اندر پیسے کتنا,True
+S08_BANK06_T3,S08,BANK,BANK-06,T3,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME ACCOUNT ANDAR PAISE KITNA,میں اکاؤنٹ اندر پیسے کتنا,True
+S08_BANK06_T4,S08,BANK,BANK-06,T4,مجھے اپنے اکاؤنٹ کا بیلنس معلوم کرنا ہے۔,ME ACCOUNT ANDAR PAISE KITNA,میں اکاؤنٹ اندر پیسے کتنا,True
+S08_BANK07_T1,S08,BANK,BANK-07,T1,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S08_BANK07_T2,S08,BANK,BANK-07,T2,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S08_BANK07_T3,S08,BANK,BANK-07,T3,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S08_BANK07_T4,S08,BANK,BANK-07,T4,میرا اے ٹی ایم کارڈ کام نہیں کر رہا۔,ME ATM_CARD KHARAB,میں اے_ٹی_ایم_کارڈ خراب,True
+S08_BANK08_T1,S08,BANK,BANK-08,T1,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S08_BANK08_T2,S08,BANK,BANK-08,T2,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S08_BANK08_T3,S08,BANK,BANK-08,T3,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S08_BANK08_T4,S08,BANK,BANK-08,T4,میرا اے ٹی ایم کارڈ گم ہو گیا ہے۔,ME ATM_CARD GUM,میں اے_ٹی_ایم_کارڈ گم,True
+S08_BANK09_T1,S08,BANK,BANK-09,T1,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME ACCOUNT ANDAR SE GHALAT PAISE CUT,میں اکاؤنٹ اندر سے غلط پیسے کٹ,True
+S08_BANK09_T2,S08,BANK,BANK-09,T2,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME ACCOUNT ANDAR SE GHALAT PAISE CUT,میں اکاؤنٹ اندر سے غلط پیسے کٹ,True
+S08_BANK09_T3,S08,BANK,BANK-09,T3,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME ACCOUNT ANDAR SE GHALAT PAISE CUT,میں اکاؤنٹ اندر سے غلط پیسے کٹ,True
+S08_BANK09_T4,S08,BANK,BANK-09,T4,میرے اکاؤنٹ سے غلط رقم کٹ گئی ہے۔,ME ACCOUNT ANDAR SE GHALAT PAISE CUT,میں اکاؤنٹ اندر سے غلط پیسے کٹ,True
+S08_BANK10_T1,S08,BANK,BANK-10,T1,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME BANK APP SHURU,میں بینک ایپ شروع,True
+S08_BANK10_T2,S08,BANK,BANK-10,T2,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME BANK APP SHURU,میں بینک ایپ شروع,True
+S08_BANK10_T3,S08,BANK,BANK-10,T3,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME BANK APP SHURU,میں بینک ایپ شروع,True
+S08_BANK10_T4,S08,BANK,BANK-10,T4,مجھے موبائل بینکنگ فعال کرنی ہے۔,ME BANK APP SHURU,میں بینک ایپ شروع,True
+S08_HOSP01_T1,S08,HOSP,HOSP-01,T1,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S08_HOSP01_T2,S08,HOSP,HOSP-01,T2,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S08_HOSP01_T3,S08,HOSP,HOSP-01,T3,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S08_HOSP01_T4,S08,HOSP,HOSP-01,T4,مجھے فوری ڈاکٹر کی ضرورت ہے۔,ME FORAN DOCTOR ZAROORAT,میں فوراً ڈاکٹر ضرورت,True
+S08_HOSP02_T1,S08,HOSP,HOSP-02,T1,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S08_HOSP02_T2,S08,HOSP,HOSP-02,T2,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S08_HOSP02_T3,S08,HOSP,HOSP-02,T3,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S08_HOSP02_T4,S08,HOSP,HOSP-02,T4,مجھے سانس لینے میں مشکل ہو رہی ہے۔,ME SANS TAKLEEF,میں سانس تکلیف,True
+S08_HOSP03_T1,S08,HOSP,HOSP-03,T1,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR DARD BUHAT,میں سینے اندر درد بہت,True
+S08_HOSP03_T2,S08,HOSP,HOSP-03,T2,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR DARD BUHAT,میں سینے اندر درد بہت,True
+S08_HOSP03_T3,S08,HOSP,HOSP-03,T3,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR DARD BUHAT,میں سینے اندر درد بہت,True
+S08_HOSP03_T4,S08,HOSP,HOSP-03,T4,میرے سینے میں شدید درد ہو رہا ہے۔,ME SEENE ANDAR DARD BUHAT,میں سینے اندر درد بہت,True
+S08_HOSP04_T1,S08,HOSP,HOSP-04,T1,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD,میں کل سے پیٹ درد,True
+S08_HOSP04_T2,S08,HOSP,HOSP-04,T2,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD,میں کل سے پیٹ درد,True
+S08_HOSP04_T3,S08,HOSP,HOSP-04,T3,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD,میں کل سے پیٹ درد,True
+S08_HOSP04_T4,S08,HOSP,HOSP-04,T4,میرے پیٹ میں کل سے درد ہو رہا ہے۔,ME KAL SE PET DARD,میں کل سے پیٹ درد,True
+S08_HOSP05_T1,S08,HOSP,HOSP-05,T1,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S08_HOSP05_T2,S08,HOSP,HOSP-05,T2,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S08_HOSP05_T3,S08,HOSP,HOSP-05,T3,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S08_HOSP05_T4,S08,HOSP,HOSP-05,T4,مجھے بہت تیز بخار ہے۔,ME BUHAT BUKHAR,میں بہت بخار,True
+S08_HOSP06_T1,S08,HOSP,HOSP-06,T1,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S08_HOSP06_T2,S08,HOSP,HOSP-06,T2,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S08_HOSP06_T3,S08,HOSP,HOSP-06,T3,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S08_HOSP06_T4,S08,HOSP,HOSP-06,T4,مجھے چکر آ رہے ہیں اور کمزوری محسوس ہو رہی ہے۔,ME CHAKAR MEHSOOS OR JISM KAMZOOR,میں چکر محسوس اور جسم کمزور,True
+S08_HOSP07_T1,S08,HOSP,HOSP-07,T1,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI SE ALLERGY,میں یہ دوائی سے الرجی,True
+S08_HOSP07_T2,S08,HOSP,HOSP-07,T2,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI SE ALLERGY,میں یہ دوائی سے الرجی,True
+S08_HOSP07_T3,S08,HOSP,HOSP-07,T3,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI SE ALLERGY,میں یہ دوائی سے الرجی,True
+S08_HOSP07_T4,S08,HOSP,HOSP-07,T4,مجھے اس دوا سے الرجی ہے۔,ME YE DAWAI SE ALLERGY,میں یہ دوائی سے الرجی,True
+S08_HOSP08_T1,S08,HOSP,HOSP-08,T1,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE ISTAMAL,میں یہ دوائی پہلے سے استعمال,True
+S08_HOSP08_T2,S08,HOSP,HOSP-08,T2,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE ISTAMAL,میں یہ دوائی پہلے سے استعمال,True
+S08_HOSP08_T3,S08,HOSP,HOSP-08,T3,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE ISTAMAL,میں یہ دوائی پہلے سے استعمال,True
+S08_HOSP08_T4,S08,HOSP,HOSP-08,T4,میں پہلے سے یہ دوا استعمال کر رہا/رہی ہوں۔,ME YE DAWAI PEHLE SE ISTAMAL,میں یہ دوائی پہلے سے استعمال,True
+S08_HOSP09_T1,S08,HOSP,HOSP-09,T1,میری رپورٹ کب ملے گی؟,ME KAB REPORT DENA GE,میں کب رپورٹ دینا گے,True
+S08_HOSP09_T2,S08,HOSP,HOSP-09,T2,میری رپورٹ کب ملے گی؟,ME KAB REPORT DENA GE,میں کب رپورٹ دینا گے,True
+S08_HOSP09_T3,S08,HOSP,HOSP-09,T3,میری رپورٹ کب ملے گی؟,ME KAB REPORT DENA GE,میں کب رپورٹ دینا گے,True
+S08_HOSP09_T4,S08,HOSP,HOSP-09,T4,میری رپورٹ کب ملے گی؟,ME KAB REPORT DENA GE,میں کب رپورٹ دینا گے,True
+S08_HOSP10_T1,S08,HOSP,HOSP-10,T1,مجھے دوا کیسے اور کتنی بار لینی ہے؟,YE DAWAI KHANA KA TAREEKA OR KITNA KHANA,یہ دوائی کھانا کا طریقہ اور کتنا کھانا,True
+S08_HOSP10_T2,S08,HOSP,HOSP-10,T2,مجھے دوا کیسے اور کتنی بار لینی ہے؟,YE DAWAI KHANA KA TAREEKA OR KITNA KHANA,یہ دوائی کھانا کا طریقہ اور کتنا کھانا,True
+S08_HOSP10_T3,S08,HOSP,HOSP-10,T3,مجھے دوا کیسے اور کتنی بار لینی ہے؟,YE DAWAI KHANA KA TAREEKA OR KITNA KHANA,یہ دوائی کھانا کا طریقہ اور کتنا کھانا,True
+S08_HOSP10_T4,S08,HOSP,HOSP-10,T4,مجھے دوا کیسے اور کتنی بار لینی ہے؟,YE DAWAI KHANA KA TAREEKA OR KITNA KHANA,یہ دوائی کھانا کا طریقہ اور کتنا کھانا,True
+S08_NADRA01_T1,S08,NADRA,NADRA-01,T1,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S08_NADRA01_T2,S08,NADRA,NADRA-01,T2,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S08_NADRA01_T3,S08,NADRA,NADRA-01,T3,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S08_NADRA01_T4,S08,NADRA,NADRA-01,T4,مجھے نیا شناختی کارڈ بنوانا ہے۔,ME NAYA CNIC BANWANA,میں نیا شناختی_کارڈ بنوانا,True
+S08_NADRA02_T1,S08,NADRA,NADRA-02,T1,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S08_NADRA02_T2,S08,NADRA,NADRA-02,T2,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S08_NADRA02_T3,S08,NADRA,NADRA-02,T3,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S08_NADRA02_T4,S08,NADRA,NADRA-02,T4,میرا شناختی کارڈ گم ہو گیا ہے۔,ME CNIC GUM,میں شناختی_کارڈ گم,True
+S08_NADRA03_T1,S08,NADRA,NADRA-03,T1,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S08_NADRA03_T2,S08,NADRA,NADRA-03,T2,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S08_NADRA03_T3,S08,NADRA,NADRA-03,T3,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S08_NADRA03_T4,S08,NADRA,NADRA-03,T4,مجھے شناختی کارڈ کی تجدید کروانی ہے۔,ME CNIC DOBARA BANWANA,میں شناختی_کارڈ دوبارہ بنوانا,True
+S08_NADRA04_T1,S08,NADRA,NADRA-04,T1,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT BARAH_E_KARAM TABDEEL,میں نام غلط براہ_کرم تبدیل,True
+S08_NADRA04_T2,S08,NADRA,NADRA-04,T2,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT BARAH_E_KARAM TABDEEL,میں نام غلط براہ_کرم تبدیل,True
+S08_NADRA04_T3,S08,NADRA,NADRA-04,T3,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT BARAH_E_KARAM TABDEEL,میں نام غلط براہ_کرم تبدیل,True
+S08_NADRA04_T4,S08,NADRA,NADRA-04,T4,میرے نام میں غلطی ہے، اسے درست کروانا ہے۔,ME NAM GHALAT BARAH_E_KARAM TABDEEL,میں نام غلط براہ_کرم تبدیل,True
+S08_NADRA05_T1,S08,NADRA,NADRA-05,T1,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME PATA TABDEEL KARWANA,میں پتہ تبدیل کروانا,True
+S08_NADRA05_T2,S08,NADRA,NADRA-05,T2,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME PATA TABDEEL KARWANA,میں پتہ تبدیل کروانا,True
+S08_NADRA05_T3,S08,NADRA,NADRA-05,T3,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME PATA TABDEEL KARWANA,میں پتہ تبدیل کروانا,True
+S08_NADRA05_T4,S08,NADRA,NADRA-05,T4,مجھے اپنا پتہ تبدیل کروانا ہے۔,ME PATA TABDEEL KARWANA,میں پتہ تبدیل کروانا,True
+S08_NADRA06_T1,S08,NADRA,NADRA-06,T1,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S08_NADRA06_T2,S08,NADRA,NADRA-06,T2,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S08_NADRA06_T3,S08,NADRA,NADRA-06,T3,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S08_NADRA06_T4,S08,NADRA,NADRA-06,T4,مجھے فیملی رجسٹریشن سرٹیفکیٹ چاہیے۔,ME FRC CERTIFICATE CHAHTA,میں ایف_آر_سی سرٹیفکیٹ چاہتا,True
+S08_NADRA07_T1,S08,NADRA,NADRA-07,T1,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT,میں نیا پاسپورٹ,True
+S08_NADRA07_T2,S08,NADRA,NADRA-07,T2,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT,میں نیا پاسپورٹ,True
+S08_NADRA07_T3,S08,NADRA,NADRA-07,T3,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT,میں نیا پاسپورٹ,True
+S08_NADRA07_T4,S08,NADRA,NADRA-07,T4,مجھے نیا پاسپورٹ بنوانا ہے۔,ME NAYA PASSPORT,میں نیا پاسپورٹ,True
+S08_NADRA08_T1,S08,NADRA,NADRA-08,T1,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S08_NADRA08_T2,S08,NADRA,NADRA-08,T2,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S08_NADRA08_T3,S08,NADRA,NADRA-08,T3,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S08_NADRA08_T4,S08,NADRA,NADRA-08,T4,مجھے پاسپورٹ کی تجدید کروانی ہے۔,ME PASSPORT DOBARA BANWANA,میں پاسپورٹ دوبارہ بنوانا,True
+S08_NADRA09_T1,S08,NADRA,NADRA-09,T1,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KONSA KAGHZAT ZAROORAT,کون_سا کاغذات ضرورت,True
+S08_NADRA09_T2,S08,NADRA,NADRA-09,T2,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KONSA KAGHZAT ZAROORAT,کون_سا کاغذات ضرورت,True
+S08_NADRA09_T3,S08,NADRA,NADRA-09,T3,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KONSA KAGHZAT ZAROORAT,کون_سا کاغذات ضرورت,True
+S08_NADRA09_T4,S08,NADRA,NADRA-09,T4,اس کام کے لیے کون سے کاغذات درکار ہیں؟,KONSA KAGHZAT ZAROORAT,کون_سا کاغذات ضرورت,True
+S08_NADRA10_T1,S08,NADRA,NADRA-10,T1,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S08_NADRA10_T2,S08,NADRA,NADRA-10,T2,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S08_NADRA10_T3,S08,NADRA,NADRA-10,T3,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S08_NADRA10_T4,S08,NADRA,NADRA-10,T4,میرا بایومیٹرک کام نہیں کر رہا۔,ME BIOMETRIC KHARAB,میں بایومیٹرک خراب,True
+S08_TRANS01_T1,S08,TRANS,TRANS-01,T1,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KONSA,کراچی جانا بس کون_سا,True
+S08_TRANS01_T2,S08,TRANS,TRANS-01,T2,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KONSA,کراچی جانا بس کون_سا,True
+S08_TRANS01_T3,S08,TRANS,TRANS-01,T3,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KONSA,کراچی جانا بس کون_سا,True
+S08_TRANS01_T4,S08,TRANS,TRANS-01,T4,مجھے کراچی جانا ہے، کون سی بس جائے گی؟,KARACHI JANA BUS KONSA,کراچی جانا بس کون_سا,True
+S08_TRANS02_T1,S08,TRANS,TRANS-02,T1,یہ بس کہاں جائے گی؟,YE BUS KAHA JANA,یہ بس کہاں جانا,True
+S08_TRANS02_T2,S08,TRANS,TRANS-02,T2,یہ بس کہاں جائے گی؟,YE BUS KAHA JANA,یہ بس کہاں جانا,True
+S08_TRANS02_T3,S08,TRANS,TRANS-02,T3,یہ بس کہاں جائے گی؟,YE BUS KAHA JANA,یہ بس کہاں جانا,True
+S08_TRANS02_T4,S08,TRANS,TRANS-02,T4,یہ بس کہاں جائے گی؟,YE BUS KAHA JANA,یہ بس کہاں جانا,True
+S08_TRANS03_T1,S08,TRANS,TRANS-03,T1,یہ بس کب روانہ ہوگی؟,BUS RAWANA KAB,بس روانہ کب,True
+S08_TRANS03_T2,S08,TRANS,TRANS-03,T2,یہ بس کب روانہ ہوگی؟,BUS RAWANA KAB,بس روانہ کب,True
+S08_TRANS03_T3,S08,TRANS,TRANS-03,T3,یہ بس کب روانہ ہوگی؟,BUS RAWANA KAB,بس روانہ کب,True
+S08_TRANS03_T4,S08,TRANS,TRANS-03,T4,یہ بس کب روانہ ہوگی؟,BUS RAWANA KAB,بس روانہ کب,True
+S08_TRANS04_T1,S08,TRANS,TRANS-04,T1,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S08_TRANS04_T2,S08,TRANS,TRANS-04,T2,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S08_TRANS04_T3,S08,TRANS,TRANS-04,T3,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S08_TRANS04_T4,S08,TRANS,TRANS-04,T4,ٹکٹ کتنے کا ہے؟,TICKET PAISE KIA,ٹکٹ پیسے کیا,True
+S08_TRANS05_T1,S08,TRANS,TRANS-05,T1,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET,میں چاہتا ایک ٹکٹ,True
+S08_TRANS05_T2,S08,TRANS,TRANS-05,T2,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET,میں چاہتا ایک ٹکٹ,True
+S08_TRANS05_T3,S08,TRANS,TRANS-05,T3,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET,میں چاہتا ایک ٹکٹ,True
+S08_TRANS05_T4,S08,TRANS,TRANS-05,T4,مجھے ایک ٹکٹ چاہیے۔,ME CHAHTA EK TICKET,میں چاہتا ایک ٹکٹ,True
+S08_TRANS06_T1,S08,TRANS,TRANS-06,T1,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S08_TRANS06_T2,S08,TRANS,TRANS-06,T2,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S08_TRANS06_T3,S08,TRANS,TRANS-06,T3,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S08_TRANS06_T4,S08,TRANS,TRANS-06,T4,میری سیٹ کا نمبر کیا ہے؟,ME SEAT NUMBER KIA,میں سیٹ نمبر کیا,True
+S08_TRANS07_T1,S08,TRANS,TRANS-07,T1,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S08_TRANS07_T2,S08,TRANS,TRANS-07,T2,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S08_TRANS07_T3,S08,TRANS,TRANS-07,T3,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S08_TRANS07_T4,S08,TRANS,TRANS-07,T4,مجھے یہاں اترنا ہے۔,ME YAHA UTARNA,میں یہاں اترنا,True
+S08_TRANS08_T1,S08,TRANS,TRANS-08,T1,براہِ کرم منزل آنے پر مجھے بتا دیں۔,JAB MANZIL QAREEB ME BATANA,جب منزل قریب میں بتانا,True
+S08_TRANS08_T2,S08,TRANS,TRANS-08,T2,براہِ کرم منزل آنے پر مجھے بتا دیں۔,JAB MANZIL QAREEB ME BATANA,جب منزل قریب میں بتانا,True
+S08_TRANS08_T3,S08,TRANS,TRANS-08,T3,براہِ کرم منزل آنے پر مجھے بتا دیں۔,JAB MANZIL QAREEB ME BATANA,جب منزل قریب میں بتانا,True
+S08_TRANS08_T4,S08,TRANS,TRANS-08,T4,براہِ کرم منزل آنے پر مجھے بتا دیں۔,JAB MANZIL QAREEB ME BATANA,جب منزل قریب میں بتانا,True
+S08_TRANS09_T1,S08,TRANS,TRANS-09,T1,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S08_TRANS09_T2,S08,TRANS,TRANS-09,T2,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S08_TRANS09_T3,S08,TRANS,TRANS-09,T3,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S08_TRANS09_T4,S08,TRANS,TRANS-09,T4,میرا سامان گم ہو گیا ہے۔,ME SAMAN GUM,میں سامان گم,True
+S08_TRANS10_T1,S08,TRANS,TRANS-10,T1,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM SAHI JAGAH BATANA,براہ_کرم صحیح جگہ بتانا,True
+S08_TRANS10_T2,S08,TRANS,TRANS-10,T2,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM SAHI JAGAH BATANA,براہ_کرم صحیح جگہ بتانا,True
+S08_TRANS10_T3,S08,TRANS,TRANS-10,T3,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM SAHI JAGAH BATANA,براہ_کرم صحیح جگہ بتانا,True
+S08_TRANS10_T4,S08,TRANS,TRANS-10,T4,براہِ کرم مجھے صحیح پلیٹ فارم بتائیں۔,BARAH_E_KARAM SAHI JAGAH BATANA,براہ_کرم صحیح جگہ بتانا,True
